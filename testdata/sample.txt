@@ -1,0 +1,33 @@
+Acme Software — Terms of Service & FAQ
+
+Welcome to Acme Software. Please review our policies below. By using our services, you agree to these terms.
+
+REFUND POLICY
+
+We offer a 30-day full refund for all subscription purchases. If you are not satisfied with our product, contact support@acme.example.com within 30 days of your purchase date. Refunds are processed within 5-7 business days. Refunds apply to the first purchase only; renewal payments are non-refundable.
+
+SUBSCRIPTION CANCELLATION
+
+You may cancel your subscription at any time from your account settings. Navigate to Billing > Subscription and click Cancel. Your access continues until the end of the current billing period. We do not prorate partial months. Cancellation takes effect immediately for the next billing cycle.
+
+PAYMENT METHODS
+
+We accept Visa, Mastercard, American Express, PayPal, and bank transfer (ACH) for annual plans. All prices are in USD unless otherwise stated. Invoices are sent via email upon each successful payment.
+
+FREE TRIAL
+
+New users receive a 14-day free trial. No credit card required to start. Full feature access during the trial. At the end of 14 days, you may choose a paid plan or your account will be downgraded to the free tier with limited features.
+
+SUPPORT CONTACT
+
+For technical support: support@acme.example.com. For billing: billing@acme.example.com. Response time: within 24 hours on business days. Include your account email and a clear description of the issue.
+
+DATA PRIVACY
+
+We collect only what is necessary to provide our service. We do not sell your data. Data is stored in encrypted form and retained per our retention policy. You may request data export or deletion by contacting privacy@acme.example.com.
+
+API RATE LIMITS
+
+Free tier: 100 requests per minute. Pro tier: 1,000 requests per minute. Enterprise: custom limits. Exceeding limits returns HTTP 429. Use exponential backoff for retries.
+
+LAST UPDATED: January 2025
